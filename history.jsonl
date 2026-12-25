@@ -104,4 +104,8 @@
 {"attempt": 1, "conclusion": "success", "day": "2026-12-22", "id": 157662645646, "job": "stats", "queued_s": 17, "run_s": 22, "runner": "hosted", "workflow": "ci-stats"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-23", "id": 158536409176, "job": "bump", "queued_s": 22, "run_s": 57, "runner": "hosted", "workflow": "omarchy"}
 {"attempt": 1, "conclusion": "success", "day": "2026-12-23", "id": 158586968576, "job": "stats", "queued_s": 7, "run_s": 17, "runner": "hosted", "workflow": "ci-stats"}
+{"attempt": 1, "conclusion": "cancelled", "day": "2026-12-23", "id": 159004446536, "job": "install and boot the release VM image", "queued_s": 0, "run_s": 86400, "runner": "self-hosted", "workflow": "nightly VM image"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-24", "id": 159397718437, "job": "bump", "queued_s": 6, "run_s": 78, "runner": "hosted", "workflow": "omarchy"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-24", "id": 159444455592, "job": "stats", "queued_s": 6, "run_s": 14, "runner": "hosted", "workflow": "ci-stats"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-24", "id": 159750728072, "job": "report", "queued_s": 6, "run_s": 4, "runner": "hosted", "workflow": "nightly VM image"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-25", "id": 160068973080, "job": "bump", "queued_s": 6, "run_s": 69, "runner": "hosted", "workflow": "omarchy"}
