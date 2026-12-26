@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" font-family="sans-serif" font-size="11"><rect width="100%" height="100%" fill="#1a1b26"/>
-<text x="10" y="20" fill="#c0caf5" font-size="14">Most CI time, 2026-12-14 to 2026-12-24</text>
+<text x="10" y="20" fill="#c0caf5" font-size="14">Most CI time, 2026-12-14 to 2026-12-25</text>
 <text x="324" y="46" fill="#a9b1d6" text-anchor="end">nightly VM image / install and boot the release VM i</text><rect class="bar" x="330" y="34" width="300.0" height="16" fill="#e0af68"/><text x="636.0" y="46" fill="#c0caf5">48.0 h </text>
 <text x="324" y="68" fill="#a9b1d6" text-anchor="end">weekly / install-stock-iso</text><rect class="bar" x="330" y="56" width="150.0" height="16" fill="#e0af68"/><text x="486.0" y="68" fill="#c0caf5">24.0 h </text>
 <text x="324" y="90" fill="#a9b1d6" text-anchor="end">install check / install</text><rect class="bar" x="330" y="78" width="150.0" height="16" fill="#e0af68"/><text x="486.0" y="90" fill="#c0caf5">24.0 h </text>
