@@ -112,3 +112,5 @@
 {"attempt": 1, "conclusion": "success", "day": "2026-12-25", "id": 160094284021, "job": "stats", "queued_s": 6, "run_s": 13, "runner": "hosted", "workflow": "ci-stats"}
 {"attempt": 1, "conclusion": "success", "day": "2026-12-26", "id": 160578875218, "job": "build", "queued_s": 5, "run_s": 1942, "runner": "hosted", "workflow": "arm64"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-26", "id": 160579615896, "job": "bump", "queued_s": 6, "run_s": 75, "runner": "hosted", "workflow": "omarchy"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-26", "id": 160599991257, "job": "stats", "queued_s": 10, "run_s": 15, "runner": "hosted", "workflow": "ci-stats"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-27", "id": 161093629259, "job": "bump", "queued_s": 18, "run_s": 56, "runner": "hosted", "workflow": "omarchy"}
