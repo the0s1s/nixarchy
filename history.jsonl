@@ -142,3 +142,5 @@
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 161850978731, "job": "propose", "queued_s": 7, "run_s": 9, "runner": "hosted", "workflow": "weekly"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-28", "id": 162086989413, "job": "report", "queued_s": 5, "run_s": 3, "runner": "hosted", "workflow": "nightly VM image"}
 {"attempt": 1, "conclusion": "failure", "day": "2026-12-29", "id": 162478599862, "job": "bump", "queued_s": 6, "run_s": 67, "runner": "hosted", "workflow": "omarchy"}
+{"attempt": 1, "conclusion": "success", "day": "2026-12-29", "id": 162536865447, "job": "stats", "queued_s": 7, "run_s": 18, "runner": "hosted", "workflow": "ci-stats"}
+{"attempt": 1, "conclusion": "failure", "day": "2026-12-30", "id": 163238334376, "job": "bump", "queued_s": 14, "run_s": 60, "runner": "hosted", "workflow": "omarchy"}
